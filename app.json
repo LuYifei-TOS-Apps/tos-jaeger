@@ -1,0 +1,33 @@
+{
+  "id": "jaeger",
+  "recipe": "jaeger-v1",
+  "version": "2.23.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-jaeger#readme",
+  "official": "https://www.jaegertracing.io/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Jaeger",
+      "auth": "The Jaeger Authors",
+      "descript": "Collect and inspect distributed traces in a single local Jaeger instance.",
+      "important": "NAS loopback ports 19245 for the UI and 19246 for OTLP HTTP. Trace storage is temporary.",
+      "release_note": "First TOS release of Jaeger with local in-memory trace storage."
+    },
+    "zh-cn": {
+      "name": "Jaeger",
+      "auth": "Jaeger 贡献者",
+      "descript": "在本机运行 Jaeger，收集和查看分布式追踪数据。",
+      "important": "NAS 本机回环端口 19245 用于查询界面，19246 用于 OTLP HTTP。追踪数据临时保存在内存。",
+      "release_note": "Jaeger 首次发布 TOS 版本，支持本地内存追踪存储。"
+    },
+    "zh-hk": {
+      "name": "Jaeger",
+      "auth": "Jaeger 貢獻者",
+      "descript": "在本機運行 Jaeger，收集和查看分散式追蹤資料。",
+      "important": "NAS 本機迴環連接埠 19245 用於查詢介面，19246 用於 OTLP HTTP。追蹤資料暫存在記憶體。",
+      "release_note": "Jaeger 首次發佈 TOS 版本，支援本機記憶體追蹤儲存。"
+    }
+  }
+}
